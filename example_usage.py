@@ -2,6 +2,9 @@
 """
 Script de ejemplo: Uso de la plataforma académica
 Demuestra cómo crear estudiantes, docentes, cursos y matrículas
+
+Nota: también existe una interfaz web Bootstrap en la raíz del servidor
+que permite realizar estas operaciones visualmente.
 """
 
 import requests
