@@ -42,6 +42,7 @@
 - ✅ **Health checks** - Verificación de salud del contenedor
 - ✅ **docker-compose.yml** - Orquestación local
 - ✅ **Optimización de imagen** - Uso de slim images
+- ✅ **Frontend Bootstrap** integrado y servido desde `/` para prueba visual
 
 ### 6. **Integración Continua (CI/CD)**
 - ✅ **GitHub Actions** - Pipeline automático
