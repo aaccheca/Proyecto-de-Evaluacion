@@ -79,6 +79,25 @@ docker run -p 5000:5000 academic-platform
 docker-compose up
 ```
 
+## 🖥️ Frontend Web
+
+La aplicación incluye una interfaz sencilla basada en Bootstrap 5. Está disponible
+en la ruta raíz `http://localhost:5000/` y permite:
+
+- Crear/listar estudiantes, docentes y cursos
+- Matricular estudiantes en cursos
+- Registrar calificaciones
+- Visualizar datos en listas dinámicas
+
+Los assets (CSS/JS) se sirven desde `/static` y el HTML se encuentra en
+`app/templates/index.html`. El comportamiento se implementa en
+`app/static/scripts.js`.
+
+Puedes usarla inmediatamente una vez arranque el servidor (`python main.py`)
+
+La interfaz es básica pero completa para propósitos de evaluación; puedes
+mejorarla con más estilos o componentes si deseas.
+
 ## 📚 API Endpoints
 
 ### Estudiantes
@@ -106,6 +125,8 @@ docker-compose up
 - `GET /api/health` - Verificar estado API
 
 ## 📋 Estructura del Proyecto
+
+(Se añadió carpeta `app/templates` y `app/static` para frontend)
 
 ```
 ├── app/
