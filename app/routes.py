@@ -147,3 +147,11 @@ def obtener_calificacion(matricula_id):
 def health_check():
     """Verificar estado de la aplicación"""
     return jsonify({'status': 'ok', 'mensaje': 'API de Gestión Académica funcionando'}), 200
+
+
+# ============ FRONTEND ============
+@api_bp.route('/', methods=['GET'])
+def home_page():
+    """Servir la página web principal"""
+    from flask import render_template
+    return render_template('index.html')

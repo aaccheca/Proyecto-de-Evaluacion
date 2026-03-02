@@ -15,6 +15,12 @@ Un proyecto **COMPLETO** con todos los objetivos de aprendizaje:
 
 ## 🚀 EJECUTAR LA APLICACIÓN
 
+### 🎨 Acceder al Frontend
+La aplicación ofrece una interfaz web Bootstrap accesible en `http://localhost:5000/`.
+Solo inicia el servidor y apunta el navegador a la raíz. La UI permite realizar
+las mismas operaciones que los endpoints REST.
+
+
 ### Opción 1: Ejecución Local (Recomendado para desarrollo)
 
 ```bash
