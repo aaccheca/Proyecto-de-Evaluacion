@@ -13,4 +13,10 @@ def create_app():
     from app.routes import api_bp
     app.register_blueprint(api_bp)
     
+    # ruta raíz del frontend
+    from flask import render_template
+    @app.route('/')
+    def home():
+        return render_template('index.html')
+    
     return app

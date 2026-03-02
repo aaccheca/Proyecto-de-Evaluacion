@@ -152,3 +152,11 @@ class TestHealth:
         assert response.status_code == 200
         data = response.get_json()
         assert data['status'] == 'ok'
+    
+    def test_homepage(self, client):
+        """Página inicial debe cargar"""
+        response = client.get('/')
+        # debería devolver HTML
+        assert response.status_code == 200
+        assert b'<html' in response.data
+
