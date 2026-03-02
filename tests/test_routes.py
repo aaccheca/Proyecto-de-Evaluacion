@@ -159,4 +159,10 @@ class TestHealth:
         # debería devolver HTML
         assert response.status_code == 200
         assert b'<html' in response.data
+    
+    def test_static_assets(self, client):
+        """Archivos estáticos deben ser accesibles"""
+        resp = client.get('/static/styles.css')
+        assert resp.status_code == 200
+        assert b'background-color' in resp.data
 
